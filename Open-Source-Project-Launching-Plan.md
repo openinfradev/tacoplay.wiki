@@ -40,8 +40,8 @@ _(참고: 위의 정보는 SKT T3K Strategy Hub 조직에서 오픈소스SW분�
 * Project (stable한 프로젝트)와 Incubation Project (PoC레벨)로 나누어 운영 
 ### TACOPLAY (Transform-Able Cloud Orchestrator)  
 
-### DECAPOD (DEClarative APplication Orchestration & Delivery) ← KAHO의 공식 프로젝트명 
-* Incubation Project
+### DECAPOD (DEClarative APplication Orchestration & Delivery) 
+* Incubation Project (얼마전 소개했던 KAHO의 공식 프로젝트명) 
    * Kustomize + Helm Operator + Argo Workflow 기반의 Declarative Application 배포 기술 
    * Kubernetes상에서 Infrastructure 혹은 PaaS 서비스 구성을 위해 필요한 Add-on Tools를 배포하는데 사용 
    * Airship Armada를 대체하는 기술로 사용 예정 
