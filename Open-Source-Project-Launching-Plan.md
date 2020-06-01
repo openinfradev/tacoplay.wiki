@@ -37,7 +37,7 @@ _(참고: 위의 정보는 SKT T3K Strategy Hub 조직에서 오픈소스SW분�
 * HANUIT 산하 프로젝트 : 초기는 2~3개의 프로젝트로 시작하여, 점차적으로 참여회사와 프로젝트를 넓혀감 
 
 ## 2-2. Projects 
-* Project (stable한 프로젝트)와 Incubation Project (PoC레벨)로 나누어 운영 
+Project (stable한 프로젝트)와 Incubation Project (PoC레벨)로 나누어 운영 
 ### TACOPLAY (Transform-Able Cloud Orchestrator)  
 
 ### DECAPOD (DEClarative APplication Orchestration & Delivery) 
