@@ -26,7 +26,7 @@ _(참고: 위의 정보는 SKT T3K Strategy Hub 조직에서 오픈소스SW분�
 
 # 2. 구조 (안) 
 * **Organization**: Cloud Native Infrastructure 관련 오픈소스 기술들을 호스팅 
-* **Project**s: 서로 연계가 가능한 오픈소스SW 프로젝트, Organization 산하에 여러개가 존재할 수 있음
+* **Projects**: 서로 연계가 가능한 오픈소스SW 프로젝트, Organization 산하에 여러개가 존재할 수 있음
 
 ## 2-1. Organization: HANUIT (가칭) 
 * Cloud Native 인프라, Cloud Computing 분야 오픈소스SW 프로젝트
